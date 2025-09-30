@@ -1,0 +1,18 @@
+#wrap{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    
+}
+#songlink{
+      position: fixed;
+      bottom:2px;
+      left: 6px;
+      border: 1px solid #000000;
+      padding: 2px 10px;
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      flex-direction: row;
+      row-gap: 2px;
+      gap: 1px;
+}
